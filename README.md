@@ -1,2 +1,2 @@
-# enbi-choi-treering.github.io
+# dendro-edu.github.io
 Self-Study Platform for Wood Anatomy and Dendrochronology 
